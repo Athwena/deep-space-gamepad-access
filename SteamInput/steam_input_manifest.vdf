@@ -1,0 +1,164 @@
+"Action Manifest"
+{
+	"configurations"
+	{
+		"controller_xbox360"
+		{
+			"0"
+			{
+				"path"		"layout_xbox360.vdf"
+			}
+		}
+		"controller_xboxone"
+		{
+			"0"
+			{
+				"path"		"layout_xbox.vdf"
+			}
+		}
+		"controller_generic"
+		{
+			"0"
+			{
+				"path"		"layout_xbox360.vdf"
+			}
+		}
+		"controller_ps4"
+		{
+			"0"
+			{
+				"path"		"layout_ps.vdf"
+			}
+		}
+		"controller_ps5"
+		{
+			"0"
+			{
+				"path"		"layout_ps5.vdf"
+			}
+		}
+		"controller_switch_pro"
+		{
+			"0"
+			{
+				"path"		"layout_switch.vdf"
+			}
+		}
+		"controller_switch_joycon_pair"
+		{
+			"0"
+			{
+				"path"		"layout_switch.vdf"
+			}
+		}
+		"controller_neptune"
+		{
+			"0"
+			{
+				"path"		"layout_steamdeck.vdf"
+			}
+		}
+	}
+	"actions"
+	{
+		"Default"
+		{
+			"title"		"#Set_Default"
+			"legacy_set"		"0"
+			"StickPadGyro"
+			{
+				"MoveCursor"
+				{
+					"title"		"#Action_MoveCursor"
+					"input_mode"		"joystick_move"
+				}
+				"ScrollAndFine"
+				{
+					"title"		"#Action_ScrollAndFine"
+					"input_mode"		"joystick_move"
+				}
+			}
+			"AnalogTrigger"
+			{
+				"LeftTriggerAnalog"
+				{
+					"title"		"#Action_LeftTriggerAnalog"
+				}
+				"RightTriggerAnalog"
+				{
+					"title"		"#Action_RightTriggerAnalog"
+				}
+			}
+			"Button"
+			{
+				"BtnSouth"		"#Action_BtnSouth"
+				"BtnEast"		"#Action_BtnEast"
+				"BtnWest"		"#Action_BtnWest"
+				"BtnNorth"		"#Action_BtnNorth"
+				"BumperL"		"#Action_BumperL"
+				"BumperR"		"#Action_BumperR"
+				"TriggerL"		"#Action_TriggerL"
+				"TriggerR"		"#Action_TriggerR"
+				"BtnView"		"#Action_BtnView"
+				"BtnMenu"		"#Action_BtnMenu"
+				"StickLClick"		"#Action_StickLClick"
+				"StickRClick"		"#Action_StickRClick"
+				"DPadUp"		"#Action_DPadUp"
+				"DPadDown"		"#Action_DPadDown"
+				"DPadLeft"		"#Action_DPadLeft"
+				"DPadRight"		"#Action_DPadRight"
+			}
+		}
+	}
+	"localization"
+	{
+		"english"
+		{
+			"Set_Default"		"Gamepad Controls"
+			"Action_MoveCursor"		"Move Virtual Cursor"
+			"Action_ScrollAndFine"		"Scroll Lists / Fine Aim"
+			"Action_LeftTriggerAnalog"		"Left Trigger (Slow / Rotate CCW)"
+			"Action_RightTriggerAnalog"		"Right Trigger (Fast / Rotate CW)"
+			"Action_BtnSouth"		"Confirm / Grab & Place (South)"
+			"Action_BtnEast"		"Cancel / Back (East)"
+			"Action_BtnWest"		"Rotate CW / Inspect / Advance (West)"
+			"Action_BtnNorth"		"Flip / Magnifier / Bargain (North)"
+			"Action_BumperL"		"Jump Prev Area / Prev Tab (LB)"
+			"Action_BumperR"		"Jump Next Area / Next Tab (RB)"
+			"Action_TriggerL"		"Left Trigger Action (LT)"
+			"Action_TriggerR"		"Right Trigger Action (RT)"
+			"Action_BtnView"		"Toggle Prompt Bar (View / Share)"
+			"Action_BtnMenu"		"Pause / Options (Menu)"
+			"Action_StickLClick"		"8-Way Radial Wheel (L3)"
+			"Action_StickRClick"		"Sort Menu / Snap (R3)"
+			"Action_DPadUp"		"D-Pad Up / Shutter"
+			"Action_DPadDown"		"D-Pad Down / Ring Bell"
+			"Action_DPadLeft"		"D-Pad Left / Tablet"
+			"Action_DPadRight"		"D-Pad Right / Collect Counter"
+		}
+		"schinese"
+		{
+			"Set_Default"		"深空手柄通操控"
+			"Action_MoveCursor"		"移动虚拟光标"
+			"Action_ScrollAndFine"		"列表滚动 / 精细微调"
+			"Action_LeftTriggerAnalog"		"左扳机 (精确减速 / 逆转)"
+			"Action_RightTriggerAnalog"		"右扳机 (加速移动 / 顺转)"
+			"Action_BtnSouth"		"确认 / 抓取与放置 (下键)"
+			"Action_BtnEast"		"取消 / 返回 (右键)"
+			"Action_BtnWest"		"旋转 / 检查 / 推进对话 (左键)"
+			"Action_BtnNorth"		"翻转 / 放大镜 / 砍价 (上键)"
+			"Action_BumperL"		"区域前切 / 上一页 (LB)"
+			"Action_BumperR"		"区域后切 / 下一页 (RB)"
+			"Action_TriggerL"		"左扳机功能 (LT)"
+			"Action_TriggerR"		"右扳机功能 (RT)"
+			"Action_BtnView"		"显隐按键引导栏 (View / Share)"
+			"Action_BtnMenu"		"暂停 / 选项菜单 (Menu)"
+			"Action_StickLClick"		"八向情景轮盘 (L3)"
+			"Action_StickRClick"		"整理菜单 / 智能吸附 (R3)"
+			"Action_DPadUp"		"十字键上 / 开关卷帘门"
+			"Action_DPadDown"		"十字键下 / 叫下一位顾客"
+			"Action_DPadLeft"		"十字键左 / 开关平板"
+			"Action_DPadRight"		"十字键右 / 一键转移柜台"
+		}
+	}
+}

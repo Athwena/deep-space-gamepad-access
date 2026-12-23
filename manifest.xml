@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>deep_space_gamepad_access</ID>
+  <Name>Deep Space Gamepad Access / 深空手柄通</Name>
+  <Author>Athwena</Author>
+  <ModVersion>1.4.0</ModVersion>
+  <Description>Native gamepad &amp; handheld support (Steam Deck / Xbox / PS / Switch): dual-mode virtual cursor, Tap-to-Latch drag &amp; drop, LS 8-way radial wheel, LB/RB quick jumps, RS Sort Menu, Steam Input &amp; pure-managed fallback, and full in-game rebinding. | 原生级手柄与掌机操控扩展：双模虚拟光标、点按抓取、LS八向轮盘、LB/RB跨区直达、RS整理菜单、Steam原生输入支持与全按键自定义。</Description>
+  <GameVersions>
+    <Version>1.0</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>DeepSpaceGamepadAccess.dll</Assembly>
+  </Assemblies>
+  <Capabilities>
+    <Capability>steam</Capability>
+  </Capabilities>
+</Manifest>

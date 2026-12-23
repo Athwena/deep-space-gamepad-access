@@ -1,0 +1,17 @@
+{
+  "deep_space_gamepad_access": {
+    "name": "Deep Space Gamepad & Accessibility",
+    "description": "Native gamepad control and accessibility layer: hybrid dual-mode virtual cursor, magnetic snap alignment, tap-to-latch dragging with self-healing release, D-Pad discrete grid stepping, 8-way situational radial wheel, and dynamic contextual pixel key prompts. Perfectly tailored for handhelds and single-hand play.",
+    "section_title": "Deep Space Gamepad Settings",
+    "sensitivity_label": "Cursor Sensitivity",
+    "sensitivity_tip": "Maximum screen movement speed of the virtual cursor",
+    "deadzone_label": "Stick Deadzone",
+    "deadzone_tip": "Deadzone percentage to eliminate stick drift",
+    "snap_label": "Magnetic Snap Strength",
+    "snap_tip": "Damping and magnetic pull strength when hovering over buttons and item centers",
+    "drag_tap_label": "Tap-to-Latch Dragging (Accessibility)",
+    "drag_tap_tip": "Single tap A to grab, single tap A to place. Eliminates holding left click for long periods",
+    "toggle_hotkey_label": "Gamepad Override Master Switch (ToggleKey)",
+    "toggle_hotkey_tip": "Quickly toggle gamepad input takeover on or off"
+  }
+}

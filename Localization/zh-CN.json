@@ -1,0 +1,17 @@
+{
+  "deep_space_gamepad_access": {
+    "name": "深空手柄通：原生级手柄操控与无障碍导航",
+    "description": "原生级手柄操控与深度无障碍交互层：混合双模虚拟光标、智能磁吸对齐、点按抓取拖拽自愈、十字键网格步进、8向情景轮盘与复古像素动态键位提示，完美支持掌机与单手操作。",
+    "section_title": "深空手柄通配置",
+    "sensitivity_label": "光标灵敏度",
+    "sensitivity_tip": "调整手柄虚拟光标在屏幕上的最大移动速度",
+    "deadzone_label": "摇杆死区",
+    "deadzone_tip": "过滤摇杆漂移的初始盲区百分比",
+    "snap_label": "智能磁吸对齐强度",
+    "snap_tip": "靠近按钮与物品中心时的减速阻尼与自动吸附拉力",
+    "drag_tap_label": "点按抓取 (Tap-to-Latch 无障碍)",
+    "drag_tap_tip": "开启后单按 A 抓取，单按 A 放置，无需全程死按左键；关闭则为传统长按拖拽",
+    "toggle_hotkey_label": "手柄接管备用总开关 (ToggleKey)",
+    "toggle_hotkey_tip": "快捷启用或暂停手柄虚拟输入接管"
+  }
+}

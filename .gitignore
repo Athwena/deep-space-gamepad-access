@@ -1,0 +1,24 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.pdb
+*.nupkg
+
+# IDE & user-specific files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Directory.Build.user.props
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Unused / unrelated local assets and legacy internal dev log
+Assets/*.jpg
+Assets/bg_radial_dim_grid.png
+DeepSpaceGamepadAccess-NexusMods*.png
+DEVELOPMENT_LOG.md

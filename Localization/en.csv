@@ -1,0 +1,11 @@
+# en.csv - Deep Space Gamepad Access
+deep_space_gamepad_access_name,Deep Space Gamepad Access
+deep_space_gamepad_access_desc,"Native gamepad & handheld support: dual-mode virtual cursor, Tap-to-Latch drag & drop, LS 8-way radial wheel, LB/RB quick jumps, RS Sort Menu, and full controller rebinding."
+wheel_counter,Counter
+wheel_magnifier,Magnifier
+wheel_tablet,Tablet
+wheel_cassette,Cassette
+wheel_center,Center
+wheel_storage,Storage
+wheel_shelf,Shelf
+wheel_trashcan,Trashcan
